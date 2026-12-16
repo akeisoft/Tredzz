@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<!-- Замените путь на логотип или баннер приложения -->
-<img src="assets/icon.png" alt="Tredzz Icon" width="96" height="96" />
 
 # tredzz.
 
@@ -154,7 +152,6 @@ No. Tredzz is an independent application and is not affiliated with, endorsed by
 
 * **Website:** [tredzz.com](https://YOUR-WEBSITE-URL)
 * **Threads:** [@tredzz](https://www.threads.net/@YOUR_HANDLE)
-* **Contact & Support:** [support@YOUR-DOMAIN](mailto:support@YOUR-DOMAIN)
 * **Releases:** [v1.0 Changelog](https://github.com/USERNAME/tredzz/releases/tag/v1.0.0)
 
 ---
